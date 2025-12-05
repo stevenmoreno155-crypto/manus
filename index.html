@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no">
+    <meta name="description" content="Acceso oficial a la experiencia de casino online: tragamonedas, casino en vivo y mega bonos.">
+    <meta property="og:title" content="Casino Oficial - Bono de Bienvenida">
+    <meta property="og:description" content="Juegos en vivo, slots destacados y promociones exclusivas.">
+    <meta name="theme-color" content="#08112B">
+    <title>Casino Oficial - Experiencia Online</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.85em' font-size='80'>🎰</text></svg>">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #1a0d2e;
+            --bg-alt: #2d1b4e;
+            --bg-soft: #4a2c5a;
+            --gradient: linear-gradient(135deg, #2a1b3d, #0f0520 70%);
+            --primary: #d4af37;
+            --primary-glow: #d4af3755;
+            --accent: #e6a8ff;
+            --gold: #d4af37;
+            --gold-bright: #f4d03f;
+            --gold-dark: #b8941f;
+            --blue: #9d7ce8;
+            --blue-dark: #7a5fcf;
+            --success: #29D366;
+            --text: #f0e6ff;
+            --muted: #c8b8e0;
+            --radius: 16px;
+            --header-h: 380px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: url('images/fondo.png') center center / cover no-repeat fixed;
+            color: var(--text);
+            font-size: 16px;
+            line-height: 1.5;
+            min-height: 100vh;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Header */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 40;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            padding: 20px;
+            background: linear-gradient(180deg, rgba(26, 13, 46, 0.95) 0%, rgba(26, 13, 46, 0.7) 70%, transparent 100%);
+            backdrop-filter: blur(10px);
+        }
+
+        .logos {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+        }
+
+        .logos img {
+            height: 60px;
+            width: auto;
+            object-fit: contain;
+            filter: drop-shadow(0 4px 12px rgba(212, 175, 55, 0.3));
+        }
+
+        /* Main Content */
+        main {
+            padding-top: 140px;
+            padding-bottom: 40px;
+            max-width: 800px;
+            margin: 0 auto;
+            padding-left: 20px;
+            padding-right: 20px;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 8px 24px;
+            background: linear-gradient(135deg, var(--blue), var(--blue-dark));
+            border-radius: 50px;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 16px rgba(157, 124, 232, 0.4);
+        }
+
+        .hero-card {
+            background: rgba(26, 13, 46, 0.85);
+            backdrop-filter: blur(20px);
+            border-radius: var(--radius);
+            padding: 40px 30px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 16px;
+            background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-shadow: 0 2px 20px var(--primary-glow);
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            color: var(--muted);
+            margin-bottom: 30px;
+            font-weight: 500;
+        }
+
+        /* WhatsApp Button */
+        .whatsapp-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            padding: 18px 40px;
+            background: var(--success);
+            color: white;
+            font-size: 1.1rem;
+            font-weight: 700;
+            border-radius: 12px;
+            border: 2px dashed rgba(255, 255, 255, 0.3);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            box-shadow: 0 6px 24px rgba(41, 211, 102, 0.4);
+        }
+
+        .whatsapp-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 32px rgba(41, 211, 102, 0.6);
+            background: #25c75a;
+        }
+
+        .whatsapp-btn img {
+            width: 28px;
+            height: 28px;
+        }
+
+        .notice {
+            font-size: 0.9rem;
+            color: var(--gold-bright);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Bonus Table */
+        .bonus-table {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2px;
+            background: rgba(212, 175, 55, 0.2);
+            border-radius: 12px;
+            overflow: hidden;
+            margin: 30px 0;
+        }
+
+        .bonus-cell {
+            background: rgba(26, 13, 46, 0.9);
+            padding: 20px 15px;
+            text-align: center;
+        }
+
+        .bonus-label {
+            font-size: 0.75rem;
+            color: var(--muted);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .bonus-value {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--gold-bright);
+        }
+
+        .disclaimer {
+            font-size: 0.75rem;
+            color: var(--muted);
+            text-align: center;
+            margin-top: 15px;
+            opacity: 0.7;
+        }
+
+        /* Games Section */
+        .games-section {
+            margin-top: 40px;
+        }
+
+        .games-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .games-title::before {
+            content: '⭐';
+            font-size: 1.2rem;
+        }
+
+        .games-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .game-card {
+            aspect-ratio: 1;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .game-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 24px rgba(212, 175, 55, 0.4);
+        }
+
+        .game-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .games-image-container {
+            width: 100%;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+        }
+
+        .games-image-container img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            background: rgba(26, 13, 46, 0.8);
+            backdrop-filter: blur(10px);
+            margin-top: 60px;
+        }
+
+        footer p {
+            font-size: 0.85rem;
+            color: var(--muted);
+            margin-bottom: 10px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            .logos img {
+                height: 50px;
+            }
+
+            .hero-card {
+                padding: 30px 20px;
+            }
+
+            .bonus-table {
+                grid-template-columns: 1fr;
+            }
+
+            .games-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 1.75rem;
+            }
+
+            .whatsapp-btn {
+                padding: 16px 30px;
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logos">
+            <img src="images/logo-montecarlo.png" alt="Montecarlo">
+            <img src="images/logo-zeus.png" alt="Zeus">
+            <img src="images/logo-betluck.png" alt="Betluck">
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <span class="badge">ACCESO VIP</span>
+            <div class="hero-card">
+                <h1>SUPER BONO$ DE BIENVENIDA</h1>
+                <p class="subtitle">Escribinos apretando el botón de abajo</p>
+                
+                <a href="https://wa.link/tu-enlace" class="whatsapp-btn" target="_blank" rel="noopener noreferrer">
+                    <img src="images/logo_whatsapp.png" alt="WhatsApp">
+                    WHATSAPP OFFICIAL
+                </a>
+                
+                <p class="notice">ATENCIÓN Y RETIROS SIN LÍMITES LAS 24 HS</p>
+                
+                <div class="bonus-table">
+                    <div class="bonus-cell">
+                        <div class="bonus-label">BONO</div>
+                        <div class="bonus-value">100%</div>
+                    </div>
+                    <div class="bonus-cell">
+                        <div class="bonus-label">Mínimo de CARGA</div>
+                        <div class="bonus-value">$1.000</div>
+                    </div>
+                    <div class="bonus-cell">
+                        <div class="bonus-label">Mínimo de RETIRO</div>
+                        <div class="bonus-value">$2.000</div>
+                    </div>
+                </div>
+                
+                <p class="disclaimer">+18 El juego es solo 18. Gama con responsabilidad</p>
+            </div>
+        </section>
+
+        <section class="games-section">
+            <h2 class="games-title">Nuevos</h2>
+            <div class="games-image-container">
+                <img src="images/juegos.png" alt="Juegos destacados">
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2024 Casino Oficial. Todos los derechos reservados.</p>
+        <p>+18 | Juega con responsabilidad</p>
+    </footer>
+
+    <script>
+        // Smooth scroll behavior
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.hero-card, .games-section').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
